@@ -1,4 +1,4 @@
-FROM alpine:3.19
+FROM alpine:3.21
 
 MAINTAINER Marco Gittler <marco@gitma.de>
 
