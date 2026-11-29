@@ -1,4 +1,4 @@
-FROM alpine:3.21
+FROM alpine:3.24
 
 MAINTAINER Marco Gittler <marco@gitma.de>
 
@@ -15,4 +15,3 @@ RUN apk update \
 EXPOSE 25
 
 CMD ["postfix","start-fg"]
-
